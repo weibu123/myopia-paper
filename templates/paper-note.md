@@ -5,6 +5,7 @@
 - Status: candidate
 - Tier:
 - Source:
+- Source page:
 - arXiv:
 - PubMed:
 - DOI:
@@ -13,6 +14,7 @@
 - Date added:
 - Tags:
 - Data modalities:
+- Raw artifacts:
 
 ## One-Sentence Takeaway
 
@@ -42,4 +44,3 @@
 - Follow-up questions:
 
 ## Reading Notes
-

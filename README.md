@@ -33,17 +33,22 @@ A 层最重要；B/C/D 层用于补充方法、评估范式和可迁移技术，
 │   ├── index.md
 │   ├── log.md
 │   ├── papers/               # 精读论文笔记
+│   ├── sources/              # 来源登记页，连接原始资料和长期笔记
 │   ├── concepts/             # 概念、方法、数据集、指标
-│   ├── questions/            # 长期研究问题
+│   ├── questions/            # 长期研究问题、阶段性答案和证据缺口
 │   └── synthesis/            # 分层综述与阶段性判断
 ├── raw/
 │   ├── pdfs/
+│   ├── assets/
+│   ├── fulltext/
 │   └── notes/
 ├── scripts/
 │   ├── fetch_arxiv.py
 │   └── fetch_pubmed.py
 └── templates/
     ├── paper-note.md
+    ├── question-note.md
+    ├── source-note.md
     └── synthesis-note.md
 ```
 
@@ -68,6 +73,27 @@ inbox/YYYY-MM-DD-pubmed.md
 ```text
 请根据 AGENTS.md，阅读最新的 arXiv 和 PubMed inbox，按 A/B/C/D 层筛选，列出最值得精读的 5 篇，并说明哪些只适合作为方法参考。
 ```
+
+## 原始资料层
+
+项目采用两层来源管理：
+
+- `raw/` 保存原始或最小加工资料，例如 PDF、全文抓取、图表和手工摘录。这里的文件应视为不可变证据。
+- `library/sources/` 保存来源登记页，记录原始链接、raw 文件位置、抓取状态和对应的长期论文笔记。
+
+长期解读、判断和综合结论只写入 `library/`，不要直接改写 `raw/` 中的原始资料。
+
+## 长期问题层
+
+`library/questions/` 用于沉淀高价值研究问题。每个问题页应包含：
+
+- 当前短答案。
+- 为什么这个问题重要。
+- 当前证据。
+- 证据缺口。
+- 下一步阅读目标。
+
+当日常问答中出现可长期复用的问题时，应回写到 `library/questions/`，而不是只停留在聊天记录里。
 
 ## 推荐节奏
 
@@ -101,3 +127,22 @@ Codex 自动化任务 `Daily myopia paper email update` 会每天 09:00 运行�
 python .\scripts\fetch_arxiv.py --date 2026-05-12 --include-seen
 python .\scripts\fetch_pubmed.py --date 2026-05-12 --include-seen
 ```
+
+## Wiki 健康检查
+
+运行：
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE='1'
+python .\scripts\lint_wiki.py
+```
+
+当前 lint 会检查：
+
+- 论文笔记是否缺 source page、层级、数据模态、局限等关键字段。
+- source page 是否缺来源字段、是否链接回论文笔记。
+- `library/index.md` 是否遗漏论文、来源、概念或综述页。
+- 概念页是否孤立。
+- source page 是否还没有本地 PDF 或全文归档。
+
+`ERROR` 代表结构需要修复；`WARN` 通常代表需要人工补充或后续归档。

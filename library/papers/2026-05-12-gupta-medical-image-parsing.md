@@ -5,6 +5,7 @@
 - Status: candidate
 - Tier: C
 - Source: arXiv
+- Source page: [[sources/arxiv-2605.11438]]
 - arXiv: http://arxiv.org/abs/2605.11438v1
 - PubMed:
 - DOI:
@@ -13,6 +14,7 @@
 - Date added: 2026-05-13
 - Tags: medical image parsing, structured reporting, segmentation, clinical representation
 - Data modalities: medical images, structured report-like outputs
+- Raw artifacts: source page created; PDF/full text not archived yet
 
 ## One-Sentence Takeaway
 
@@ -57,4 +59,3 @@ Useful for designing output schemas in myopia screening. Instead of only predict
 ## Reading Notes
 
 Worth reading as a design-framework paper, not as direct evidence. Use it to shape annotation schema and model output format.
-

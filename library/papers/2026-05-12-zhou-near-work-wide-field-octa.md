@@ -5,6 +5,7 @@
 - Status: candidate
 - Tier: A
 - Source: PubMed
+- Source page: [[sources/pubmed-42115998]]
 - arXiv:
 - PubMed: https://pubmed.ncbi.nlm.nih.gov/42115998/
 - DOI: 10.1186/s12886-026-04853-2
@@ -13,6 +14,7 @@
 - Date added: 2026-05-13
 - Tags: myopia, OCTA, near work, retina, choroid
 - Data modalities: wide-field swept-source OCTA
+- Raw artifacts: source page created; PDF/full text not archived yet
 
 ## One-Sentence Takeaway
 
@@ -57,4 +59,3 @@ This paper is useful for defining OCTA-derived candidate features for myopia ris
 ## Reading Notes
 
 Prioritize a full read if the project includes OCTA or choroidal biomarkers. For pure fundus-only myopia detection, keep as background evidence rather than a core modeling paper.
-

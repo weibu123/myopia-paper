@@ -5,6 +5,7 @@
 - Status: candidate
 - Tier: C
 - Source: arXiv
+- Source page: [[sources/arxiv-2605.12031]]
 - arXiv: http://arxiv.org/abs/2605.12031v1
 - PubMed:
 - DOI:
@@ -13,6 +14,7 @@
 - Date added: 2026-05-13
 - Tags: multimodal learning, vision-tabular fusion, missing modalities, medical AI
 - Data modalities: medical images, structured clinical variables
+- Raw artifacts: source page created; PDF/full text not archived yet
 
 ## One-Sentence Takeaway
 
@@ -57,4 +59,3 @@ High transfer value if the myopia project combines image modalities with age, se
 ## Reading Notes
 
 Worth a methods-focused read. Extract architecture details, missingness simulation protocol, and whether the code is available.
-

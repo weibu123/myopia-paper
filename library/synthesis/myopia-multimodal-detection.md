@@ -15,10 +15,10 @@ Initial signal from the 2026-05-12 update: the strongest myopia-specific paper i
 
 ## Open Questions
 
-- Which modality combinations are most useful for myopia detection: fundus + OCT, fundus + axial length, or image + clinical metadata?
-- Are current datasets large enough and externally validated?
-- Do models detect myopia itself, high myopia, pathological myopia, or complications such as myopic maculopathy?
-- Which evaluation metrics matter clinically: AUC, sensitivity at high specificity, grading agreement, or referral accuracy?
+- [[questions/modality-combinations-for-myopia-detection]]
+- [[questions/what-is-the-target-label-in-myopia-ai]]
+- [[questions/external-validation-for-myopia-models]]
+- [[questions/clinically-meaningful-metrics-for-myopia-screening]]
 
 ## Linked Papers
 
