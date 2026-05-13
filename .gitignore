@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local secrets and environment files
+.env
+.env.*
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw paper files should be added deliberately.
+raw/pdfs/*
+!raw/pdfs/.gitkeep

@@ -1,0 +1,285 @@
+{
+  "timezone": "Asia/Shanghai",
+  "lookback_days": 7,
+  "max_results_per_topic": 80,
+  "pubmed_retmax_per_topic": 80,
+  "min_score": 1,
+  "ncbi_email": "",
+  "arxiv_topics": [
+    {
+      "name": "A-myopia-multimodal-core",
+      "tier": "A",
+      "enabled": true,
+      "min_score": 2,
+      "required_keywords": [
+        "myopia",
+        "high myopia",
+        "pathological myopia",
+        "pathologic myopia"
+      ],
+      "arxiv_query": "all:myopia",
+      "keywords": [
+        "myopia",
+        "high myopia",
+        "pathological myopia",
+        "pathologic myopia",
+        "fundus",
+        "retinal",
+        "retina",
+        "oct",
+        "optical coherence tomography",
+        "axial length",
+        "multimodal",
+        "multi-modal",
+        "fusion",
+        "screening",
+        "detection",
+        "diagnosis",
+        "classification",
+        "segmentation",
+        "deep learning"
+      ],
+      "negative_keywords": [
+        "laser surgery",
+        "contact lens",
+        "case report",
+        "surgery",
+        "surgical",
+        "treatment",
+        "therapy"
+      ]
+    },
+    {
+      "name": "B-ophthalmic-multimodal-detection",
+      "tier": "B",
+      "enabled": true,
+      "min_score": 2,
+      "required_keywords": [
+        "ophthalmology",
+        "retinal",
+        "retina",
+        "fundus",
+        "oct",
+        "octa",
+        "optical coherence tomography",
+        "diabetic retinopathy",
+        "glaucoma",
+        "macular degeneration"
+      ],
+      "arxiv_query": "all:retinal OR all:retina OR all:fundus OR all:ophthalmology OR all:OCT OR all:OCTA OR all:glaucoma",
+      "keywords": [
+        "ophthalmology",
+        "retinal",
+        "retina",
+        "fundus",
+        "oct",
+        "octa",
+        "optical coherence tomography",
+        "diabetic retinopathy",
+        "glaucoma",
+        "macular degeneration",
+        "multimodal",
+        "multi-modal",
+        "vision-language",
+        "image-text",
+        "fusion",
+        "screening",
+        "detection",
+        "diagnosis",
+        "classification",
+        "segmentation"
+      ],
+      "negative_keywords": []
+    },
+    {
+      "name": "C-medical-multimodal-detection",
+      "tier": "C",
+      "enabled": true,
+      "min_score": 4,
+      "required_keywords": [
+        "medical",
+        "clinical",
+        "radiology",
+        "pathology",
+        "patient",
+        "report"
+      ],
+      "arxiv_query": "all:medical OR all:clinical OR all:radiology OR all:pathology OR all:patient OR all:report",
+      "keywords": [
+        "medical imaging",
+        "clinical",
+        "radiology",
+        "pathology",
+        "multimodal",
+        "multi-modal",
+        "vision-language",
+        "image-text",
+        "report",
+        "fusion",
+        "screening",
+        "detection",
+        "diagnosis",
+        "classification",
+        "segmentation"
+      ],
+      "negative_keywords": [
+        "multimodal treatment",
+        "multimodal therapy",
+        "surgery",
+        "surgical"
+      ]
+    },
+    {
+      "name": "D-general-multimodal-detection-methods",
+      "tier": "D",
+      "enabled": true,
+      "min_score": 4,
+      "required_keywords": [
+        "detection",
+        "classification",
+        "segmentation",
+        "diagnosis",
+        "screening",
+        "prediction"
+      ],
+      "arxiv_query": "cat:cs.CV OR cat:cs.LG OR cat:cs.AI",
+      "keywords": [
+        "multimodal",
+        "multi-modal",
+        "vision-language",
+        "image-text",
+        "cross-modal",
+        "contrastive learning",
+        "foundation model",
+        "representation learning",
+        "fusion",
+        "grounding",
+        "detection",
+        "classification",
+        "segmentation",
+        "prediction"
+      ],
+      "negative_keywords": []
+    }
+  ],
+  "pubmed_topics": [
+    {
+      "name": "A-myopia-multimodal-core",
+      "tier": "A",
+      "enabled": true,
+      "min_score": 2,
+      "required_keywords": [
+        "myopia",
+        "high myopia",
+        "pathological myopia",
+        "pathologic myopia"
+      ],
+      "pubmed_query": "(myopia[Title/Abstract] OR \"high myopia\"[Title/Abstract] OR \"pathologic myopia\"[Title/Abstract] OR \"pathological myopia\"[Title/Abstract]) AND (multimodal[Title/Abstract] OR \"multi-modal\"[Title/Abstract] OR fundus[Title/Abstract] OR \"optical coherence tomography\"[Title/Abstract] OR OCT[Title/Abstract] OR \"axial length\"[Title/Abstract] OR \"deep learning\"[Title/Abstract] OR \"artificial intelligence\"[Title/Abstract] OR \"machine learning\"[Title/Abstract] OR detection[Title/Abstract] OR diagnosis[Title/Abstract] OR screening[Title/Abstract])",
+      "keywords": [
+        "myopia",
+        "high myopia",
+        "pathologic myopia",
+        "pathological myopia",
+        "multimodal",
+        "multi-modal",
+        "fundus",
+        "optical coherence tomography",
+        "oct",
+        "axial length",
+        "deep learning",
+        "artificial intelligence",
+        "machine learning",
+        "detection",
+        "diagnosis",
+        "screening",
+        "segmentation"
+      ],
+      "negative_keywords": [
+        "contact lens",
+        "laser surgery",
+        "case report",
+        "surgery",
+        "surgical",
+        "treatment",
+        "therapy"
+      ]
+    },
+    {
+      "name": "B-ophthalmic-multimodal-detection",
+      "tier": "B",
+      "enabled": true,
+      "min_score": 2,
+      "required_keywords": [
+        "ophthalmology",
+        "retinal",
+        "retina",
+        "fundus",
+        "oct",
+        "octa",
+        "optical coherence tomography",
+        "diabetic retinopathy",
+        "glaucoma",
+        "macular degeneration"
+      ],
+      "pubmed_query": "(multimodal[Title/Abstract] OR \"multi-modal\"[Title/Abstract] OR \"multi modal\"[Title/Abstract] OR fusion[Title/Abstract]) AND (retina[Title/Abstract] OR retinal[Title/Abstract] OR fundus[Title/Abstract] OR \"optical coherence tomography\"[Title/Abstract] OR OCT[Title/Abstract] OR OCTA[Title/Abstract] OR ophthalmology[Title/Abstract]) AND (detection[Title/Abstract] OR diagnosis[Title/Abstract] OR classification[Title/Abstract] OR screening[Title/Abstract] OR segmentation[Title/Abstract])",
+      "keywords": [
+        "ophthalmology",
+        "retina",
+        "retinal",
+        "fundus",
+        "optical coherence tomography",
+        "oct",
+        "octa",
+        "diabetic retinopathy",
+        "glaucoma",
+        "macular degeneration",
+        "multimodal",
+        "multi-modal",
+        "fusion",
+        "detection",
+        "diagnosis",
+        "classification",
+        "screening",
+        "segmentation"
+      ],
+      "negative_keywords": []
+    },
+    {
+      "name": "C-medical-multimodal-detection",
+      "tier": "C",
+      "enabled": true,
+      "min_score": 4,
+      "required_keywords": [
+        "medical",
+        "clinical",
+        "radiology",
+        "pathology",
+        "patient",
+        "report"
+      ],
+      "pubmed_query": "(multimodal[Title/Abstract] OR \"multi-modal\"[Title/Abstract] OR \"vision-language\"[Title/Abstract] OR fusion[Title/Abstract]) AND (detection[Title/Abstract] OR diagnosis[Title/Abstract] OR classification[Title/Abstract] OR screening[Title/Abstract] OR prediction[Title/Abstract] OR segmentation[Title/Abstract]) AND (\"medical imaging\"[Title/Abstract] OR radiology[Title/Abstract] OR pathology[Title/Abstract] OR \"clinical imaging\"[Title/Abstract] OR \"artificial intelligence\"[Title/Abstract] OR \"deep learning\"[Title/Abstract] OR \"machine learning\"[Title/Abstract]) NOT (therapy[Title/Abstract] OR treatment[Title/Abstract] OR surgery[Title/Abstract] OR rehabilitation[Title/Abstract])",
+      "keywords": [
+        "medical imaging",
+        "radiology",
+        "pathology",
+        "clinical",
+        "multimodal",
+        "multi-modal",
+        "vision-language",
+        "fusion",
+        "detection",
+        "diagnosis",
+        "classification",
+        "screening",
+        "segmentation"
+      ],
+      "negative_keywords": [
+        "multimodal treatment",
+        "multimodal therapy",
+        "surgery",
+        "surgical",
+        "rehabilitation"
+      ]
+    }
+  ]
+}
